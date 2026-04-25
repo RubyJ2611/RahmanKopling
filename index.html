@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>IkhawanulRahman — Membangun Masa Depan Digital Anda</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-fixed": "#001f24",
+                    "on-tertiary-fixed-variant": "#004e59",
+                    "error-container": "#ffdad6",
+                    "surface-container": "#eceeed",
+                    "surface-container-low": "#f2f4f3",
+                    "on-primary-fixed": "#00201f",
+                    "surface-container-high": "#e7e8e7",
+                    "primary": "#003331",
+                    "surface-dim": "#d8dad9",
+                    "secondary-container": "#9defde",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#004a54",
+                    "primary-fixed": "#b1eeea",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e1e3e2",
+                    "outline": "#707978",
+                    "tertiary": "#003239",
+                    "on-primary-fixed-variant": "#084f4d",
+                    "surface-bright": "#f8faf9",
+                    "surface-tint": "#2a6865",
+                    "inverse-on-surface": "#eff1f0",
+                    "on-error": "#ffffff",
+                    "background": "#f8faf9",
+                    "on-surface-variant": "#3f4948",
+                    "primary-fixed-dim": "#95d1ce",
+                    "on-tertiary-container": "#34bfd5",
+                    "secondary-fixed": "#a0f2e1",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#55d7ed",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#f8faf9",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-variant": "#e1e3e2",
+                    "secondary": "#046b5e",
+                    "inverse-surface": "#2e3131",
+                    "primary-container": "#004b49",
+                    "on-primary": "#ffffff",
+                    "on-secondary-fixed-variant": "#005046",
+                    "on-secondary-container": "#0f6f62",
+                    "secondary-fixed-dim": "#84d5c5",
+                    "on-secondary-fixed": "#00201b",
+                    "on-background": "#191c1c",
+                    "on-surface": "#191c1c",
+                    "tertiary-fixed": "#9eefff",
+                    "inverse-primary": "#95d1ce",
+                    "on-primary-container": "#7ebab7",
+                    "outline-variant": "#bfc8c7"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .tonal-shift-elevation {
+            box-shadow: 0 40px 60px -15px rgba(25, 28, 28, 0.04);
+        }
+        .glass-hero {
+            background: rgba(248, 250, 249, 0.6);
+            backdrop-filter: blur(20px);
+        }
+    </style>
+</head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar (Shared Component) -->
+<nav class="fixed top-0 w-full z-50 bg-emerald-50/70 dark:bg-slate-950/70 backdrop-blur-xl tonal-shift-elevation">
+<div class="flex justify-between items-center px-12 py-6 max-w-screen-2xl mx-auto">
+<div class="text-2xl font-black tracking-tighter text-emerald-900 dark:text-emerald-50 font-headline">IkhawnulRahman</div>
+<div class="hidden md:flex items-center gap-10 font-manrope tracking-tight font-semibold">
+<a class="text-emerald-700 dark:text-emerald-400 border-b-2 border-emerald-800 dark:border-emerald-400 pb-1 transition-all duration-500 ease-in-out" href="#beranda">Beranda</a>
+<a class="text-emerald-900/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all duration-500 ease-in-out" href="#tentang-kami">Tentang Kami</a>
+<a class="text-emerald-900/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all duration-500 ease-in-out" href="#layanan">Layanan</a>
+<a class="text-emerald-900/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all duration-500 ease-in-out" href="#portofolio">Portofolio</a>
+<a class="text-emerald-900/60 dark:text-emerald-100/60 hover:text-emerald-900 dark:hover:text-emerald-100 transition-all duration-500 ease-in-out" href="#kontak">Kontak</a>
+</div>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-headline font-bold scale-95 active:scale-90 transition-transform hover:opacity-80 transition-all duration-500 ease-in-out">
+                Hubungi Kami
+            </button>
+</div>
+</nav>
+<main>
+<!-- Section 1: Hero Section -->
+<section class="relative min-h-screen flex items-center pt-24 overflow-hidden" id="beranda">
+<div class="absolute inset-0 z-0">
+<img alt="Office Interior" class="w-full h-full object-cover" data-alt="Modern minimalist office interior with large windows, lush green plants, and sleek furniture in soft morning sunlight" src="rahman.jpeg"/>
+<div class="absolute inset-0 bg-gradient-to-r from-surface via-surface/80 to-transparent"></div>
+</div>
+<div class="container mx-auto px-12 relative z-10">
+<div class="max-w-3xl">
+<span class="inline-block px-4 py-1.5 rounded-full bg-secondary-container text-on-secondary-container font-label text-xs font-bold tracking-widest uppercase mb-6">Innovative Digital Solutions</span>
+<h1 class="text-7xl font-headline font-extrabold text-primary leading-[1.1] tracking-tighter mb-8">
+                        Membangun Masa Depan <span class="text-secondary italic">Digital Anda</span>
+</h1>
+<p class="text-xl text-on-surface-variant leading-relaxed mb-10 max-w-xl">
+                        Kami mengintegrasikan estetika heritage dengan fungsionalitas modern untuk menciptakan platform digital yang tak lekang oleh waktu dan berdampak nyata.
+                    </p>
+<div class="flex items-center gap-6">
+<a class="bg-primary text-on-primary px-10 py-5 rounded-xl font-headline font-bold text-lg hover:shadow-xl hover:translate-y-[-2px] transition-all duration-300" href="#kontak">
+                            Konsultasi Gratis
+                        </a>
+<a class="group flex items-center gap-2 text-primary font-headline font-bold text-lg" href="#portofolio">
+                            Lihat Karya Kami
+                            <span class="material-symbols-outlined group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Tentang Kami -->
+<section class="py-32 bg-surface" id="tentang-kami">
+<div class="container mx-auto px-12">
+<div class="grid grid-cols-1 md:grid-cols-12 gap-16 items-center">
+<div class="md:col-span-5">
+<div class="relative">
+<img alt="Creative Team" class="rounded-xl shadow-2xl relative z-10" data-alt="Diverse creative team collaborating around a wooden table in a brightly lit studio with sketches and digital devices" src="rahman.jpeg"/>
+<div class="absolute -top-6 -left-6 w-32 h-32 bg-primary-fixed rounded-xl -z-0"></div>
+<div class="absolute -bottom-6 -right-6 w-48 h-48 bg-secondary-fixed opacity-50 rounded-xl -z-0"></div>
+</div>
+</div>
+<div class="md:col-span-7">
+<span class="font-label text-sm text-secondary font-bold tracking-widest uppercase mb-4 block">Tentang Kami</span>
+<h2 class="text-5xl font-headline font-bold text-primary mb-8 tracking-tight">Visi Modern untuk Warisan Abadi</h2>
+<div class="space-y-6 text-lg text-on-surface-variant leading-relaxed">
+<p>HeritageModernist lahir dari keyakinan bahwa setiap brand memiliki cerita unik yang layak diceritakan melalui medium digital yang presisi. Kami bukan sekadar agensi; kami adalah mitra strategis Anda.</p>
+<p>Misi kami adalah menyederhanakan kompleksitas teknologi menjadi pengalaman pengguna yang intuitif dan indah, memastikan bisnis Anda tetap relevan di era transformasi digital yang cepat.</p>
+</div>
+<div class="grid grid-cols-2 gap-8 mt-12">
+<div>
+<h4 class="text-4xl font-headline font-black text-primary mb-2">120+</h4>
+<p class="text-sm font-label uppercase tracking-widest text-on-surface-variant">Proyek Selesai</p>
+</div>
+<div>
+<h4 class="text-4xl font-headline font-black text-primary mb-2">15+</h4>
+<p class="text-sm font-label uppercase tracking-widest text-on-surface-variant">Penghargaan Desain</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 3: Layanan (Bento Grid) -->
+<section class="py-32 bg-surface-container-low" id="layanan">
+<div class="container mx-auto px-12">
+<div class="text-center max-w-2xl mx-auto mb-20">
+<span class="font-label text-sm text-secondary font-bold tracking-widest uppercase mb-4 block">Layanan Kami</span>
+<h2 class="text-5xl font-headline font-bold text-primary tracking-tight">Solusi Digital Komprehensif</h2>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- UI/UX Design -->
+<div class="md:col-span-2 bg-surface-container-lowest p-12 rounded-xl group hover:shadow-2xl transition-all duration-500">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-20 h-20 shrink-0 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl">design_services</span>
+</div>
+<div>
+<h3 class="text-2xl font-headline font-bold text-primary mb-4">UI/UX Design</h3>
+<p class="text-on-surface-variant leading-relaxed mb-6">Menciptakan antarmuka yang tidak hanya memukau secara visual, tetapi juga memberikan pengalaman pengguna yang mulus dan berorientasi pada konversi.</p>
+<ul class="grid grid-cols-2 gap-4 text-sm font-semibold text-primary">
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> User Research</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Prototyping</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Wireframing</li>
+<li class="flex items-center gap-2"><span class="material-symbols-outlined text-sm">check_circle</span> Visual Design</li>
+</ul>
+</div>
+</div>
+</div>
+<!-- Web Development -->
+<div class="bg-primary p-12 rounded-xl text-on-primary group hover:translate-y-[-8px] transition-all duration-500">
+<div class="w-16 h-16 bg-white/10 rounded-xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-3xl">code</span>
+</div>
+<h3 class="text-2xl font-headline font-bold mb-4">Web Development</h3>
+<p class="text-primary-fixed-dim leading-relaxed">Pengembangan situs web berperforma tinggi dengan tumpukan teknologi modern untuk skalabilitas bisnis Anda.</p>
+</div>
+<!-- Branding -->
+<div class="bg-surface-container-lowest p-12 rounded-xl group hover:translate-y-[-8px] transition-all duration-500">
+<div class="w-16 h-16 bg-secondary-container text-on-secondary-container rounded-xl flex items-center justify-center mb-8">
+<span class="material-symbols-outlined text-3xl">verified</span>
+</div>
+<h3 class="text-2xl font-headline font-bold text-primary mb-4">Branding</h3>
+<p class="text-on-surface-variant leading-relaxed">Membangun identitas merek yang kuat dan konsisten yang beresonansi dengan target audiens Anda secara emosional.</p>
+</div>
+<!-- Marketing Strategy -->
+<div class="md:col-span-2 bg-secondary-container p-12 rounded-xl group hover:shadow-xl transition-all duration-500">
+<div class="flex flex-col md:flex-row gap-12 items-center">
+<div class="w-20 h-20 shrink-0 bg-secondary text-on-secondary rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-4xl">insights</span>
+</div>
+<div>
+<h3 class="text-2xl font-headline font-bold text-on-secondary-container mb-4">Digital Strategy</h3>
+<p class="text-on-secondary-container/80 leading-relaxed">Strategi pemasaran digital berbasis data untuk meningkatkan visibilitas dan pertumbuhan organik bisnis Anda secara berkelanjutan.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 4: Portofolio -->
+<section class="py-32 bg-surface" id="portofolio">
+<div class="container mx-auto px-12">
+<div class="flex flex-col md:flex-row justify-between items-end mb-16 gap-8">
+<div class="max-w-2xl">
+<span class="font-label text-sm text-secondary font-bold tracking-widest uppercase mb-4 block">Karya Terpilih</span>
+<h2 class="text-5xl font-headline font-bold text-primary tracking-tight">Kurasi Inovasi Digital</h2>
+</div>
+<div class="flex gap-4 overflow-x-auto pb-4 md:pb-0">
+<button class="px-6 py-2 rounded-full bg-primary text-on-primary font-label text-sm font-bold">Semua</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm font-bold hover:bg-primary/10 transition-colors">Web</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm font-bold hover:bg-primary/10 transition-colors">App</button>
+<button class="px-6 py-2 rounded-full bg-surface-container-high text-on-surface-variant font-label text-sm font-bold hover:bg-primary/10 transition-colors">Branding</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<!-- Project 1 -->
+<div class="group cursor-pointer">
+<div class="aspect-[16/10] rounded-xl overflow-hidden mb-8 relative">
+<img alt="Lumina Dashboard" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Clean and minimal dark-themed SaaS dashboard interface with complex data visualizations and neon emerald accents" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCNciu4Sgw_33S1j1xA8_5i-6IV-S38IT8FiF0yEc_hRq_qeZHNi2-y4dgAtcPn9G5PP48mXGCOFgLyvnEFhOY8gQzue_lWze7dSpaKaULNWiCwg4rXtxgKsYTzOpA7CSuzHdOtKeEvOzW-OL8RFvFYRcik7hDAnZoEtnZYWhK991rM9uwKGXTrknujkd9Xbz2Qn1uKNLAWoo4_9kfYOeLpQWO-3xZ1UfJ7EZ7orcmUrKek_M4pxSqAx9Ayv-n9k2jT-Zn_XgltE53V"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-surface text-primary px-8 py-3 rounded-full font-bold">Lihat Detail</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="text-secondary font-label text-xs font-bold tracking-widest uppercase mb-2">Web Application</p>
+<h4 class="text-3xl font-headline font-bold text-primary">Lumina Analytics</h4>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl">arrow_outward</span>
+</div>
+</div>
+<!-- Project 2 -->
+<div class="group cursor-pointer">
+<div class="aspect-[16/10] rounded-xl overflow-hidden mb-8 relative">
+<img alt="E-commerce Concept" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700" data-alt="Premium lifestyle e-commerce mobile application interface showing luxury product cards and elegant typography" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYTYMq0XBIJLcs1an4-tg6Wn03fMIhzyt66Vy1GvE-5HfxlfXKMOYxzuFgW1iIjCS1O75AO7jjtDhYKEPBqsIxpIRGrI_aSpeeLY1_WHl5tmw-fPbN_sHmex9g0zhtMT_IKLuKzdRqsPCYukohpWa7npxIeM_SVKjObT6TST82X7VTc07EhSe6bU7AeXuOGjl58jfTDW0YZjdDZoya0kCL8ONPHLXSlw9izlPMsWz5a8d9Cb-AKwonVXH8Y2bL1z-WJtks_vDh91co"/>
+<div class="absolute inset-0 bg-primary/20 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-surface text-primary px-8 py-3 rounded-full font-bold">Lihat Detail</span>
+</div>
+</div>
+<div class="flex justify-between items-start">
+<div>
+<p class="text-secondary font-label text-xs font-bold tracking-widest uppercase mb-2">E-Commerce</p>
+<h4 class="text-3xl font-headline font-bold text-primary">Aura Premium Store</h4>
+</div>
+<span class="material-symbols-outlined text-primary text-3xl">arrow_outward</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 5: Kontak -->
+<section class="py-32 bg-surface-container-low" id="kontak">
+<div class="container mx-auto px-12">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-2xl">
+<div class="grid grid-cols-1 md:grid-cols-2">
+<!-- Contact Info -->
+<div class="bg-primary p-16 text-on-primary">
+<h2 class="text-5xl font-headline font-bold mb-8">Mari Mulai Sesuatu Yang Besar.</h2>
+<p class="text-primary-fixed-dim text-lg mb-12">Punya ide luar biasa atau butuh konsultasi digital? Tim kami siap membantu Anda mewujudkannya.</p>
+<div class="space-y-8">
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<div>
+<p class="text-xs font-label uppercase tracking-widest text-primary-fixed-dim">Email Kami</p>
+<p class="text-lg font-bold">IkhwanulDigital@Gmail.com</p>
+</div>
+</div>
+<div class="flex items-center gap-6">
+<div class="w-12 h-12 bg-white/10 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined">location_on</span>
+</div>
+<div>
+<p class="text-xs font-label uppercase tracking-widest text-primary-fixed-dim">Lokasi</p>
+<p class="text-lg font-bold">Binuong bangkinang,  Kampar  Riau, Indonesia</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Contact Form -->
+<div class="p-16">
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div>
+<label class="block text-sm font-label font-bold text-on-surface-variant mb-2">Nama Lengkap</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-outline-variant/20 focus:ring-0 focus:border-primary focus:bg-surface-container-lowest transition-all px-4 py-3 rounded-t-lg" placeholder="John Doe" type="text"/>
+</div>
+<div>
+<label class="block text-sm font-label font-bold text-on-surface-variant mb-2">Email Bisnis</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-outline-variant/20 focus:ring-0 focus:border-primary focus:bg-surface-container-lowest transition-all px-4 py-3 rounded-t-lg" placeholder="john@company.com" type="email"/>
+</div>
+</div>
+<div>
+<label class="block text-sm font-label font-bold text-on-surface-variant mb-2">Layanan Yang Dibutuhkan</label>
+<select class="w-full bg-surface-container-low border-0 border-b border-outline-variant/20 focus:ring-0 focus:border-primary focus:bg-surface-container-lowest transition-all px-4 py-3 rounded-t-lg">
+<option>UI/UX Design</option>
+<option>Web Development</option>
+<option>Branding</option>
+<option>Digital Strategy</option>
+</select>
+</div>
+<div>
+<label class="block text-sm font-label font-bold text-on-surface-variant mb-2">Pesan Anda</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b border-outline-variant/20 focus:ring-0 focus:border-primary focus:bg-surface-container-lowest transition-all px-4 py-3 rounded-t-lg" placeholder="Ceritakan sedikit tentang proyek Anda..." rows="4"></textarea>
+</div>
+<button class="w-full bg-secondary text-on-secondary py-4 rounded-xl font-headline font-bold text-lg hover:shadow-xl transition-all" type="submit">
+                                    Kirim Permintaan
+                                </button>
+</form>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer (Shared Component) -->
+<footer class="bg-emerald-950 dark:bg-black text-emerald-50 dark:text-emerald-200">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 px-16 py-24 w-full max-w-screen-2xl mx-auto">
+<div class="space-y-6">
+<div class="text-xl font-bold text-emerald-50 font-headline">HeritageModernist</div>
+<p class="text-emerald-100/70 leading-relaxed font-inter text-sm">Menciptakan standar baru dalam keunggulan digital melalui perpaduan tradisi dan teknologi masa depan.</p>
+</div>
+<div>
+<h4 class="font-headline font-bold mb-6">Navigasi</h4>
+<ul class="space-y-4 font-inter text-sm tracking-wide">
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#beranda">Beranda</a></li>
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#tentang-kami">Tentang Kami</a></li>
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#layanan">Layanan</a></li>
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#portofolio">Portofolio</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold mb-6">Sosial Media</h4>
+<ul class="space-y-4 font-inter text-sm tracking-wide">
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#">Instagram</a></li>
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#">LinkedIn</a></li>
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#">WhatsApp</a></li>
+<li><a class="text-emerald-100/70 hover:text-emerald-50 hover:translate-y-[-2px] transition-all duration-300 block" href="#">Email</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-headline font-bold mb-6">Kontak Bisnis</h4>
+<p class="text-emerald-100/70 font-inter text-sm leading-relaxed mb-4">Menerima proyek skala nasional &amp; internasional.</p>
+<a class="text-emerald-200 underline font-inter text-sm" href="mailto:biz@heritagemodernist.com">biz@heritagemodernist.com</a>
+</div>
+</div>
+<div class="px-16 pb-12 w-full max-w-screen-2xl mx-auto border-t border-white/5 pt-8 text-center md:text-left">
+<p class="font-inter text-sm tracking-wide text-emerald-100/50">© 2024 HeritageModernist. All rights reserved.</p>
+</div>
+</footer>
+</body></html>
